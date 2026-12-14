@@ -1,0 +1,34 @@
+/* I2: estilo de cada fila de la tabla según el estado del trabajo */
+
+.table-row-cell.fila-ingresado {
+    -fx-background-color: #FFF3CD;   /* amarillo: recién ingresado */
+}
+
+.table-row-cell.fila-en-proceso {
+    -fx-background-color: #CFE8FF;   /* azul: en proceso */
+}
+
+.table-row-cell.fila-listo {
+    -fx-background-color: #D4EDDA;   /* verde: listo para retirar */
+}
+
+.table-row-cell.fila-entregado {
+    -fx-background-color: #DADDE1;   /* gris: entregado (cerrado) */
+}
+
+.table-row-cell.fila-entregado .table-cell {
+    -fx-text-fill: #555555;
+}
+
+/* fila seleccionada: tono más oscuro del mismo color */
+.table-row-cell.fila-ingresado:selected  { -fx-background-color: #E0A800; }
+.table-row-cell.fila-en-proceso:selected { -fx-background-color: #1E90FF; }
+.table-row-cell.fila-listo:selected      { -fx-background-color: #28A745; }
+.table-row-cell.fila-entregado:selected  { -fx-background-color: #6C757D; }
+
+.table-row-cell.fila-ingresado:selected .table-cell,
+.table-row-cell.fila-en-proceso:selected .table-cell,
+.table-row-cell.fila-listo:selected .table-cell,
+.table-row-cell.fila-entregado:selected .table-cell {
+    -fx-text-fill: white;
+}

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="520.0" prefWidth="900.0" stylesheets="@trabajos.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.tallerpintura.controller.TrabajosController">
+    <children>
+        <AnchorPane prefHeight="70.0" prefWidth="900.0" style="-fx-background-color: #37474F;">
+            <children>
+                <Label layoutX="24.0" layoutY="10.0" style="-fx-text-fill: white; -fx-font-weight: bold;" text="TALLER DE PINTURA Y DESABOLLADURA">
+                    <font>
+                        <Font size="22.0" />
+                    </font>
+                </Label>
+                <Label layoutX="24.0" layoutY="40.0" style="-fx-text-fill: white;" text="Administración de trabajos registrados">
+                    <font>
+                        <Font size="15.0" />
+                    </font>
+                </Label>
+            </children>
+        </AnchorPane>
+        <Button fx:id="btnEditar" layoutX="24" layoutY="90" mnemonicParsing="false" prefHeight="35.0" prefWidth="110.0" style="-fx-background-color: #1E90FF; -fx-text-fill: white; -fx-font-weight: bold;" text="EDITAR">
+            <font>
+                <Font size="15.0" />
+            </font>
+        </Button>
+        <Button fx:id="btnEliminar" layoutX="150" layoutY="90" mnemonicParsing="false" prefHeight="35.0" prefWidth="110.0" style="-fx-background-color: RED; -fx-text-fill: white; -fx-font-weight: bold;" text="ELIMINAR">
+            <font>
+                <Font size="15.0" />
+            </font>
+        </Button>
+        <Label layoutX="560" layoutY="98" style="-fx-font-weight: bold;" text="Buscar:">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <TextField fx:id="txtBuscar" layoutX="620" layoutY="95" prefHeight="27.0" prefWidth="256" promptText="Patente, RUT o cliente" />
+        <Label fx:id="lblMensaje" layoutX="24.0" layoutY="136.0" prefHeight="32.0" prefWidth="852.0" wrapText="true" />
+        <TableView fx:id="tblTrabajos" layoutX="24.0" layoutY="178.0" prefHeight="320.0" prefWidth="852.0">
+            <columns>
+                <TableColumn fx:id="colPatente" prefWidth="110.0" text="PATENTE" />
+                <TableColumn fx:id="colTipo" prefWidth="130.0" text="TIPO" />
+                <TableColumn fx:id="colCliente" prefWidth="250.0" text="CLIENTE" />
+                <TableColumn fx:id="colEstado" prefWidth="160.0" text="ESTADO" />
+                <TableColumn fx:id="colPrecio" prefWidth="180.0" text="PRECIO" />
+            </columns>
+        </TableView>
+    </children>
+</AnchorPane>

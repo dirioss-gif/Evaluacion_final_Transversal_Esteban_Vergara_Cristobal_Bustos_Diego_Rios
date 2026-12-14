@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="640.0" prefWidth="720.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.tallerpintura.controller.TrabajoFormController">
+    <children>
+        <AnchorPane prefHeight="70.0" prefWidth="720.0" style="-fx-background-color: #37474F;">
+            <children>
+                <Label layoutX="24.0" layoutY="20.0" style="-fx-text-fill: white; -fx-font-weight: bold;" text="FORMULARIO DE TRABAJO">
+                    <font>
+                        <Font size="20.0" />
+                    </font>
+                </Label>
+            </children>
+        </AnchorPane>
+
+        <Label layoutX="24" layoutY="92" style="-fx-font-weight: bold;" text="Tipo de trabajo:" />
+        <ComboBox fx:id="cmbTipo" layoutX="140" layoutY="88" prefWidth="170.0" promptText="Seleccione..." style="-fx-background-radius: 5;" />
+        <Label layoutX="380" layoutY="92" style="-fx-font-weight: bold;" text="Patente:" />
+        <TextField fx:id="txtPatente" layoutX="500" layoutY="88" prefWidth="190.0" promptText="BCDF12 o AB1234" style="-fx-background-radius: 5;" />
+
+        <Label layoutX="24" layoutY="130" style="-fx-font-weight: bold;" text="Marca:" />
+        <TextField fx:id="txtMarca" layoutX="140" layoutY="126" prefWidth="170.0" style="-fx-background-radius: 5;" />
+        <Label layoutX="380" layoutY="130" style="-fx-font-weight: bold;" text="Modelo:" />
+        <TextField fx:id="txtModelo" layoutX="500" layoutY="126" prefWidth="190.0" style="-fx-background-radius: 5;" />
+
+        <Label layoutX="24" layoutY="168" style="-fx-font-weight: bold;" text="Año:" />
+        <Spinner fx:id="spnAnio" layoutX="140" layoutY="164" prefWidth="110.0" style="-fx-background-radius: 5;" />
+        <Label layoutX="380" layoutY="168" style="-fx-font-weight: bold;" text="Estado:" />
+        <ComboBox fx:id="cmbEstado" layoutX="500" layoutY="164" prefWidth="190.0" style="-fx-background-radius: 5;" />
+
+        <Separator layoutX="24.0" layoutY="206.0" prefWidth="672.0" />
+        <Label layoutX="24" layoutY="214" style="-fx-font-weight: bold;" text="Cliente">
+            <font>
+                <Font size="15.0" />
+            </font>
+        </Label>
+        <Label layoutX="24" layoutY="252" style="-fx-font-weight: bold;" text="RUT:" />
+        <TextField fx:id="txtRut" layoutX="140" layoutY="248" prefWidth="170.0" promptText="12345678-9" style="-fx-background-radius: 5;" />
+        <Label layoutX="24" layoutY="290" style="-fx-font-weight: bold;" text="Nombre completo:" />
+        <TextField fx:id="txtNombreCliente" layoutX="140" layoutY="286" prefWidth="330.0" style="-fx-background-radius: 5;" />
+        <Label layoutX="24" layoutY="328" style="-fx-font-weight: bold;" text="Teléfono:" />
+        <TextField fx:id="txtTelefono" layoutX="140" layoutY="324" prefWidth="170.0" promptText="9 dígitos" style="-fx-background-radius: 5;" />
+
+        <Separator layoutX="24.0" layoutY="366.0" prefWidth="672.0" />
+        <Label layoutX="24" layoutY="374" style="-fx-font-weight: bold;" text="Datos del trabajo (según el tipo)">
+            <font>
+                <Font size="15.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="24" layoutY="414" style="-fx-font-weight: bold;" text="Color:" />
+        <TextField fx:id="txtColor" layoutX="140" layoutY="410" prefWidth="170.0" style="-fx-background-radius: 5;" />
+        <Label layoutX="380" layoutY="414" style="-fx-font-weight: bold;" text="Paneles a pintar:" />
+        <Spinner fx:id="spnPaneles" layoutX="500" layoutY="410" prefWidth="110.0" style="-fx-background-radius: 5;" />
+
+        <CheckBox fx:id="chkGarantiaExtendida" layoutX="24" layoutY="452" mnemonicParsing="false" text="Con garantía extendida (solo Pintura)" />
+
+        <Label layoutX="24" layoutY="490" style="-fx-font-weight: bold;" text="Abolladuras:" />
+        <Spinner fx:id="spnAbolladuras" layoutX="140" layoutY="486" prefWidth="110.0" style="-fx-background-radius: 5;" />
+        <Label layoutX="380" layoutY="490" style="-fx-font-weight: bold;" text="Tamaño:" />
+        <ComboBox fx:id="cmbTamano" layoutX="500" layoutY="486" prefWidth="170.0" promptText="Seleccione..." style="-fx-background-radius: 5;" />
+
+        <Button fx:id="btnCrear" layoutX="24" layoutY="532" mnemonicParsing="false" prefHeight="35.0" prefWidth="110.0" style="-fx-background-color: GREEN; -fx-text-fill: white; -fx-font-weight: bold;" text="CREAR">
+            <font>
+                <Font size="15.0" />
+            </font>
+        </Button>
+        <Button fx:id="btnEditar" layoutX="150" layoutY="532" mnemonicParsing="false" prefHeight="35.0" prefWidth="110.0" style="-fx-background-color: #1E90FF; -fx-text-fill: white; -fx-font-weight: bold;" text="EDITAR">
+            <font>
+                <Font size="15.0" />
+            </font>
+        </Button>
+        <Button fx:id="btnCancelar" layoutX="276" layoutY="532" mnemonicParsing="false" prefHeight="35.0" prefWidth="110.0" style="-fx-background-color: #708090; -fx-text-fill: white; -fx-font-weight: bold;" text="CANCELAR">
+            <font>
+                <Font size="15.0" />
+            </font>
+        </Button>
+        <Label fx:id="lblMensaje" layoutX="24.0" layoutY="580.0" prefHeight="48.0" prefWidth="672.0" wrapText="true" />
+    </children>
+</AnchorPane>
